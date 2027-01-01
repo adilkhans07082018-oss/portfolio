@@ -2,12 +2,13 @@
 import * as THREE from 'three';
 
 const TECH = [
-  'WordPress', 'Elementor', 'Shopify', 'HTML5', 'CSS3', 'JavaScript', 'Photoshop', 'Illustrator',
-  'CorelDraw', 'Figma', 'Lightroom', 'Premiere Pro', 'Linux', 'Windows', 'cPanel', 'DNS & Hosting',
-  'SSL Setup', 'Localhost', 'SEO Basics', 'Email Mktg', 'Social Ads', 'Content Mgt', 'Antigravity', 'ChatGPT',
-  'Claude', 'Gemini', 'Google Flow', 'Photography',
+  'WordPress', 'Elementor', 'Divi', 'WooCommerce', 'Shopify', 'HTML5', 'CSS3', 'JavaScript',
+  'Photoshop', 'Illustrator', 'Lightroom', 'Premiere Pro', 'CorelDraw', 'Figma',
+  'Figma AI', 'ChatGPT', 'Claude', 'Gemini', 'Antigravity', 'Google Flow',
+  'SEO', 'Email Mktg', 'Social Media', 'cPanel', 'DNS & SSL', 'XAMPP',
+  'LocalWP', 'Windows/Linux', 'AnyDesk', 'TeamViewer', 'Photography', 'PDF Editing',
 ];
-const HOT = new Set(['WordPress', 'Shopify', 'Figma', 'Photoshop', 'HTML5', 'Antigravity', 'Photography']);
+const HOT = new Set(['WordPress', 'WooCommerce', 'Shopify', 'Figma', 'Photoshop', 'Antigravity', 'Photography']);
 
 function makeLabel(text, hot) {
   const c = document.createElement('canvas');

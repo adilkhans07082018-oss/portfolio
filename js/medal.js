@@ -38,7 +38,7 @@ function faceTexture() {
   engrave(() => { x.lineWidth = 4; x.beginPath(); x.arc(cx, cx, cx - 170, 0, Math.PI * 2); x.stroke(); });
 
   // circular text
-  const ring = '  DATA SCIENCE USING PYTHON  âœ¦  MICROSOFT PARTNER PROGRAM  âœ¦';
+  const ring = '  WEB DEVELOPER & GRAPHIC DESIGNER  \u2726  SINCE 2018  \u2726';
   x.font = '600 46px "JetBrains Mono", monospace';
   x.textAlign = 'center'; x.textBaseline = 'middle';
   const rr = cx - 105;
